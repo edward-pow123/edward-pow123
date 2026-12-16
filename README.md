@@ -1,17 +1,18 @@
 # edward-pow-123
 
 ## Hi I'm Edward
-- Year 12 T level Digital Software development student
+- Year 12 T Level Digital Software Development student
+- Aspiring Degree Apprentice
 - Norwich, UK
 
 ## Software/Languages
 - Python
 - Git & Github
-- Microsoft and Google office including excel
+- SQL
 
 ## Current Projects
-- Monte Carlo Test on Blackjack - simulating Blackjack and writing to Excel to perform analysis on to see how randomised moves effect the result 
-- Vending Machine project - terminal based project allowing user to purchase items from a vending machine and writing sales data to a spreadsheet and file
+- [Monte Carlo Test - Blackjackl](https://github.com/edward-pow123/Monte-Carlo-Test---Blackjack)
+- [Coin Count](https://github.com/edward-pow123/coin-count) - A terminal project that checks volunteers' coin bags by weight and tracks the money counted, using pandas and CSV files.
 
 ## Contact
 - t3ddypow@gmail.com
